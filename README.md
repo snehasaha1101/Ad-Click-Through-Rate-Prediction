@@ -152,4 +152,4 @@ billions of impressions per day**. The shape of a production system:
 | `results.csv`            | metric summary                                |
 | `calibration.png`        | predicted vs actual CTR                       |
 | `feature_importance.png` | LightGBM feature importance                   |
-| `CTR_Project_Documentation_and_QnA.pdf` | writeup + interview Q&A        |
+
